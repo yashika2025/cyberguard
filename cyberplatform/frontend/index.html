@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="CyberGuard — Unified Cyber Resource Intelligence Platform for France & Luxembourg" />
+    <title>CyberGuard | Intelligence Platform</title>
+
+    <!-- Preconnect for speed -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Only load fonts we actually need, display=optional prevents render blocking -->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet" />
+
+    <style>
+      /* Critical above-the-fold CSS - inline to prevent FOUC */
+      *{box-sizing:border-box;margin:0;padding:0}
+      html{scroll-behavior:smooth}
+      body{font-family:'Outfit',system-ui,sans-serif;background:#03060f;color:#e8edf5;min-height:100vh;overflow-x:hidden}
+      #root{min-height:100vh}
+      .font-display{font-family:'Bebas Neue',cursive}
+      .font-mono{font-family:'JetBrains Mono',monospace}
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
