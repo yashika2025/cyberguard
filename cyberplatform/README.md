@@ -21,8 +21,8 @@
 |-------|-----------|
 | Frontend | React 18 + Vite + Tailwind CSS + Recharts |
 | Backend | Python 3.11 + FastAPI |
-| Database | PostgreSQL 15 ,SQLite|
-| Cache | Redis 7 |
+| Database | SQLite|
+| Cache | In memory cache |
 | Scraping | feedparser + BeautifulSoup4 + APScheduler |
 | Chatbot | OpenAI GPT-4o-mini (with rule-based fallback) |
 | Deploy | Docker Compose |
