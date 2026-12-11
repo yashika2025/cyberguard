@@ -1,5 +1,4 @@
-# 🛡️ CyberGuard — Bi-National Threat & Compliance Hub
-Unified Cyber Resource Intelligence Platform
+# 🛡️ CyberGuard — Unified Cyber Resource Intelligence Platform
 
 > Cybercrime resources, helplines, and AI-powered guidance for **France 🇫🇷** and **Luxembourg 🇱🇺**
 
