@@ -1,4 +1,5 @@
-# 🛡️ CyberGuard — Unified Cyber Resource Intelligence Platform
+# 🛡️ CyberGuard — Bi-National Threat & Compliance Hub
+Unified Cyber Resource Intelligence Platform
 
 > Cybercrime resources, helplines, and AI-powered guidance for **France 🇫🇷** and **Luxembourg 🇱🇺**
 
@@ -21,7 +22,7 @@
 |-------|-----------|
 | Frontend | React 18 + Vite + Tailwind CSS + Recharts |
 | Backend | Python 3.11 + FastAPI |
-| Database | PostgreSQL 15 |
+| Database | PostgreSQL 15 ,SQLite|
 | Cache | Redis 7 |
 | Scraping | feedparser + BeautifulSoup4 + APScheduler |
 | Chatbot | OpenAI GPT-4o-mini (with rule-based fallback) |
